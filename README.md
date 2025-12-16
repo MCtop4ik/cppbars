@@ -6,4 +6,4 @@ Our first goal is to create progress bars.
 From this ReadME will everything start. Soonly it will be changed.
 ```
 If you want to share with us, your ideas, please, write it in discussions. We glad to know about more cool things.
-== Lastly, I will say Good Luck, SKARPT. <3
+## Lastly, I will say Good Luck, SKARPT. <3
